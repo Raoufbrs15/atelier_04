@@ -6,18 +6,19 @@ abstract class Connectable {
 class ServeurAPI implements Connectable {
   @override
   void connecter(String utilisateur) {
-    print("Connexion  pour : $utilisateur.");
+    print(" Connexion  pour : $utilisateur.");
   }
 
   @override
   void deconnecter() {
-    print("ServeurAPI : Déconnexion ");
+    print("ServeurAPI : Déconnexion réussie.");
   }
 }
+
 class BaseDeDonnees implements Connectable {
   @override
   void connecter(String utilisateur) {
-    print(" Utilisateur $utilisateur connecter");
+    print("Utilisateur : $utilisateur connecté.");
   }
 
   @override
@@ -27,5 +28,13 @@ class BaseDeDonnees implements Connectable {
 }
 
 void main() {
-  print(" Classe BaseDeDonnees ajouter");
+  var api = ServeurAPI();
+  var bdd = BaseDeDonnees();
+
+  List<Connectable> services = [api, bdd];
+
+  for (var service in services) {
+    service.connecter("Raouf");
+    service.deconnecter();
+  }
 }
