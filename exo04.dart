@@ -4,9 +4,10 @@ class Media {
   Media(this.titre);
 
   void afficherType() {
-    print("média générique.");
+    print(" un média générique.");
   }
 }
+
 class Livre extends Media {
   final String auteur;
 
@@ -14,10 +15,20 @@ class Livre extends Media {
 
   @override
   void afficherType() {
-    print("un Livre : $titre par $auteur.");
+    print(" un Livre : $titre par $auteur.");
+  }
+}
+class Film extends Media {
+  final int dureeMinutes;
+
+  Film(String titre, this.dureeMinutes) : super(titre);
+
+  @override
+  void afficherType() {
+    print(" un Film : $titre, dure : $dureeMinutes minut.");
   }
 }
 
 void main() {
-  print(" Classe Livre ajouter");
+  print(" Classe Film ajoutée");
 }
