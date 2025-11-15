@@ -4,7 +4,7 @@ class Media {
   Media(this.titre);
 
   void afficherType() {
-    print(" un média générique.");
+    print("un média générique.");
   }
 }
 
@@ -15,9 +15,10 @@ class Livre extends Media {
 
   @override
   void afficherType() {
-    print(" un Livre : $titre par $auteur.");
+    print("un Livre : $titre par $auteur.");
   }
 }
+
 class Film extends Media {
   final int dureeMinutes;
 
@@ -25,10 +26,20 @@ class Film extends Media {
 
   @override
   void afficherType() {
-    print(" un Film : $titre, dure : $dureeMinutes minut.");
+    print("un Film : $titre, dur: $dureeMinutes minut");
   }
 }
 
 void main() {
-  print(" Classe Film ajoutée");
+  // Étape 11 : liste catalogue
+  List<Media> catalogue = [
+    Livre("200", "kok"),
+    Livre("soos", "dok"),
+    Film("Inc", 150),
+    Film("Tito", 199)
+  ];
+
+  for (var media in catalogue) {
+    media.afficherType();
+  }
 }
