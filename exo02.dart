@@ -3,8 +3,17 @@ class Point {
   double _y;
 
   Point(this._x, this._y);
+
+  void move(double dx, double dy) {
+    _x += dx;
+    _y += dy;
+  }
+
+  void display() {
+    print("Point(x: $_x, y: $_y)");
+  }
 }
 
 void main() {
-  print("Classe Point créée avec constructeur");
+  print(" Méthodes move , display ajoutées");
 }
