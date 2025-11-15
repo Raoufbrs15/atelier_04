@@ -2,9 +2,10 @@ abstract class Forme {
   double calculerAire();
 
   void afficherMessage() {
-    print("Calcul  laire");
+    print("Calcul laire");
   }
 }
+
 class Cercle extends Forme {
   final double rayon;
 
@@ -15,7 +16,18 @@ class Cercle extends Forme {
     return 3.14159 * rayon * rayon;
   }
 }
+class Rectangle extends Forme {
+  final double longueur;
+  final double largeur;
+
+  Rectangle(this.longueur, this.largeur);
+
+  @override
+  double calculerAire() {
+    return longueur * largeur;
+  }
+}
 
 void main() {
-  print(" Classe Cercle créée avec calculerAire()");
+  print(" Classe Rectangle créée");
 }
