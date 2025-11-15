@@ -18,13 +18,25 @@ class Livre {
     print("le total de livres : $totalLivres");
   }
 }
+class Roman extends Livre {
+  String genre;
+
+  Roman(String titre, String auteur, this.genre) : super(titre, auteur);
+
+  @override
+  void afficherInfos() {
+    print("Titre: $titre, Auteur: $auteur, Genre: $genre, Pages: $pages");
+  }
+}
 
 void main() {
-  var livre1 = Livre("1900", "snop");
-  var livre2 = Livre("jak", "sparo");
+  var livre1 = Livre("1900", "snoop");
+  var roman1 = Roman("kackkos", "Adops", "fbi");
+  var roman2 = Roman("tikol", "lokj", "Aventure");
 
   livre1.afficherInfos();
-  livre2.afficherInfos();
+  roman1.afficherInfos();
+  roman2.afficherInfos();
 
   Livre.afficherTotalLivres();
 }
