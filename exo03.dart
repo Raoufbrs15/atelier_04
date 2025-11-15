@@ -14,5 +14,7 @@ class Compte {
 }
 
 void main() {
-  print(" Méthode depot() ajoutée");
+  var compte = Compte("Raouf9991");
+  compte.depot(200);
+  print("Solde : ${compte.solde}");
 }
