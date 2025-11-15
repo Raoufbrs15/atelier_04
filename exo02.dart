@@ -15,5 +15,8 @@ class Point {
 }
 
 void main() {
-  print(" Méthodes move , display ajoutées");
+  var pt = Point(2, 5);
+  pt.display();
+  pt.move(-1, 3);
+  pt.display();
 }
