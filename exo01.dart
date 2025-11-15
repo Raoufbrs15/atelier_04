@@ -1,0 +1,11 @@
+class Couleur {
+  final int r;
+  final int g;
+  final int b;
+
+  Couleur(this.r, this.g, this.b);
+}
+
+void main() {
+  print("Exercice 1 - Étape 3");
+}
